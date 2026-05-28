@@ -1,14 +1,14 @@
 README_PROMPT = """
 
-Write a professional GitHub README.
+Write a professional GitHub README for a modern AI SaaS application.
 
 Include:
-- Project Overview
-- Features
-- Tech Stack
-- Installation
-- Usage
-- Future Improvements
+- project overview
+- features
+- architecture
+- installation
+- API usage
+- future improvements
 
 Return ONLY markdown.
 
@@ -17,14 +17,17 @@ Return ONLY markdown.
 
 BACKEND_PROMPT = """
 
-Generate ONLY Python FastAPI backend code.
+Generate ONLY FastAPI backend code.
 
 Requirements:
 - FastAPI app
-- one route
+- SQLite database
+- one AI-related API endpoint
 - clean structure
+- production-style coding
+- proper imports
 
-Return ONLY Python code.
+Return ONLY valid Python code.
 Do NOT explain anything.
 
 """
@@ -36,10 +39,15 @@ Generate ONLY React App.jsx code.
 
 Requirements:
 - modern dark UI
-- AI SaaS homepage
-- functional React component
+- glassmorphism design
+- AI SaaS landing page
+- navbar
+- hero section
+- feature cards
+- responsive layout
 
 Return ONLY React code.
 Do NOT explain anything.
 
 """
+
